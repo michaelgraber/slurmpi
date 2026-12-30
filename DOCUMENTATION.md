@@ -53,12 +53,12 @@ Host is up (0.0016s latency).
 Nmap done: 256 IP addresses (5 hosts up) scanned in 2.21 seconds
 
 ```
-![devices.png](docs/imagesdevices.png)
+![devices.png](docs/images/devices.png)
 
 ### Architecture
 The cluster contains a Storage Node, a Worker Node and a Control Plan which also can be used as Worker Node.
 The Storage Node uses a 128GB USB Stick as Storage and shares its storage with NFS to the Cluster.
-![architecture.png](docs/imagesarchitecture.png)
+![architecture.png](docs/images/architecture.png)
 
 The physical cluster was setup with a Router which allows to use a SIM Card or existing WLAN for Internet access and prepares the internal network, a Switch, a Power Supply and the three Raspberry Pi 4B Nodes.
 ![the_cluster.jpg](docs/images/the_cluster.jpg)
